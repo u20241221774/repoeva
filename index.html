@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Noticias</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+ <header class="site-header">
+    <nav class="top-nav">
+      <h1 class="brand">Noticias Rinascita de Se</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Noticias</a></li>
+        <li><a href="admin.html">Admin</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="search-box">
+        <input id="search" type="text" placeholder="Buscar...">
+        <button id="btn-search" class="btn small">Search</button>
+      </div>
+    </nav>
+  </header>
+
+ <section class="noticias">
+  <article>
+    <h2>Noticia</h2>
+    <p>Lorem ipsum dolor sit amet,</p>
+    <img src="https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/43f6/live/34c73370-89a3-11f0-b391-6936825093bd.jpg.webp" alt="Noticia 1">
+    <a class="btn" href="https://euobserver.com/" target="_blank">Leer completa</a>
+  </article>
+
+  <article>
+    <h2>Noticia</h2>
+    <p>Lorem ipsum dolor sit amet,</p>
+    <img src="https://imagenes.elpais.com/resizer/v2/DYOOZ7G7F5FYZD24CFTFCFIEOM.jpg?auth=3beda9d3bf970a824006e30006b4ec0ad4595f20d09adf50d0a894c6d8a49459&width=980" alt="Noticia 2">
+    <a class="btn" href="https://www.bbc.com" target="_blank">Leer completa</a>
+  </article>
+
+  <article>
+    <h2>Noticia</h2>
+    <p>Lorem ipsum dolor sit amet,</p>
+    <img src="https://www.elespectador.com/resizer/v2/NDVIMLZRQJCILF6RVHRIVWAKTI.jpg?auth=0fadbd7c128289e23560f3ba547839f6f49cc54aab3a219a15847c233b194381&width=920&height=613&smart=true&quality=60" alt="Noticia 3">
+    <a class="btn" href="https://elpais.com/" target="_blank">Leer completa</a>
+  </article>
+</section>
+
+    <section class="mt-5">
+      <h3 style="text-align: center;">Otras Páginas de Noticias</h3>
+      <br>
+      <div class="row">
+        <div class="col-md-6">
+          <h4>Nacionales</h4>
+
+          <p>
+            <button class="btn btn-link" data-bs-toggle="collapse" data-bs-target="#bogota" aria-expanded="false" aria-controls="bogota">
+              Bogotá
+            </button>
+          </p>
+          <div class="collapse" id="bogota">
+            <ul>
+              <li><a href="https://www.eltiempo.com">El Tiempo</a></li>
+              <li><a href="https://www.elespectador.com/">El Espectador</a></li>
+            </ul>
+          </div>
+
+          <p>
+            <button class="btn btn-link" data-bs-toggle="collapse" data-bs-target="#neiva" aria-expanded="false" aria-controls="neiva">
+              Neiva
+            </button>
+          </p>
+          <div class="collapse" id="neiva">
+            <ul>
+              <li><a href="https://www.lanacion.com.co/">La Nación</a></li>
+              <li><a href="https://diariodelhuila.com/">El Diario del Huila</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <h4>Internacionales</h4>
+
+          <p>
+            <button class="btn btn-link" data-bs-toggle="collapse" data-bs-target="#usa" aria-expanded="false" aria-controls="usa">
+              EE.UU
+            </button>
+          </p>
+          <div class="collapse" id="usa">
+            <ul>
+              <li><a href="https://www.nytimes.com/">The New York Times</a></li>
+              <li><a href="https://www.latimes.com/">Los Angeles Times</a></li>
+            </ul>
+          </div>
+
+          <p>
+            <button class="btn btn-link" data-bs-toggle="collapse" data-bs-target="#argentina" aria-expanded="false" aria-controls="argentina">
+              Argentina
+            </button>
+          </p>
+          <div class="collapse" id="argentina">
+            <ul>
+              <li><a href="https://www.lanacion.com.ar/">La Nación</a></li>
+              <li><a href="https://www.clarin.com/">El Clarín</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap JS + Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script -->
+  <script defer src="script.js"></script>
+</body>
+</html>
